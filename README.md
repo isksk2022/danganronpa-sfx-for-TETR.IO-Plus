@@ -9,8 +9,8 @@ Two versions of the soundpacks are included:
 - WITH SPOILERS: Contains sound effects from Danganronpa 1: Trigger Happy Havoc, Danganronpa 2: Goodbye Despair, Danganronpa V3: Killing Harmony, and some Danganronpa 2x2 effects from the demo and character/game trailers (as of 12/27/26). 
 # Installation Guide
 1. Install TETR.IO Plus:
-- Firefox (Browser): Install TETR.IO Plus from Mozilla Add-ons
-- Desktop Client: Download TETR.IO Plus from GitLab
+- Firefox (Browser): Install TETR.IO Plus from Mozilla Add-ons: https://addons.mozilla.org/en-US/firefox/addon/tetrio-plus/
+- Desktop Client: Download TETR.IO Plus from GitLab: https://gitlab.com/UniQMG/tetrio-plus
 2. Open TETR.IO Plus. Navigate through the settings until you find the **Manage Data / Import TPSE** button.
 3. In the newly opened window, locate the **Import Anything** section at the very top and select **Browse**. Navigate to the location where you downloaded this repository's sound effect files. Select the configuration you want to import (.tpse or .zip) and wait for the import to complete successfully. You only need to import one or the other; you do not need to import both.
 4. After importing the configuration, close the data management window and return to the main TETR.IO Plus settings. Scroll up to the **Sound Effects** section and make sure the **Enable Custom SFX** checkbox is enabled.
