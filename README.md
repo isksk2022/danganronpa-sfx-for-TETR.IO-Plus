@@ -1,5 +1,5 @@
 # Danganronpa SFX
-A collection of custom sound effect (SFX) configurations for TETR.IO, designed to be imported through TETR.IO Plus based on the Danganronpa Series. 
+A collection of custom sound effect (SFX) configurations for TETR.IO, designed to be imported through TETR.IO Plus based on the Danganronpa series. 
 This repository includes two supported file formats:
 - TPSE (.tpse): A JSON-based TETR.IO Plus settings file. This is the recommended format for importing configurations.
 - ZIP (.zip): An alternative package format that can also be imported directly, though it may be a little slower.
